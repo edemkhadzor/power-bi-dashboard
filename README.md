@@ -3,4 +3,4 @@ Business intelligence and interactive data visualisation using Microsoft Power B
 
 ## Dashboard Preview
 
-![Power BI Dashboard](dashboard.png.png)
+![Power BI Dashboard](dashboard.png)
